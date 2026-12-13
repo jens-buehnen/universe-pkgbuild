@@ -1,5 +1,5 @@
 pkgname=('fish-dotfiles')
-pkgver=r37.672646e
+pkgver=r38.62d0291
 pkgrel=1
 pkgdesc='my fish configs'
 arch=('any')
