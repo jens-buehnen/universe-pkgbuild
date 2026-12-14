@@ -1,6 +1,6 @@
 _pkgname=freetube
 pkgname=${_pkgname}-nightly
-pkgver=0.26.1.build8216.44a95d8
+pkgver=0.26.1.build8222.41c4bac
 pkgrel=1
 pkgdesc="A private YouTube client (nightly build)"
 arch=('x86_64')
